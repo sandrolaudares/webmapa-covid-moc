@@ -1,0 +1,52 @@
+[
+ {
+  "titulo": "Mapa Graduado Covid Montes Claros - 2020",
+  "arquivo": "data/img/mapas/01_mapa_graduado_covid_montes_claros_2020.jpg",
+  "original": "01. Mapa Graduado Covid Montes Claros - 2020.png"
+ },
+ {
+  "titulo": "Mapa Graduado Covid Montes Claros - 2021",
+  "arquivo": "data/img/mapas/02_mapa_graduado_covid_montes_claros_2021.jpg",
+  "original": "02. Mapa Graduado Covid Montes Claros - 2021.png"
+ },
+ {
+  "titulo": "Mapa Kernel COVID Montes Claros - 2020",
+  "arquivo": "data/img/mapas/03_mapa_kernel_covid_montes_claros_2020.jpg",
+  "original": "03. Mapa Kernel COVID Montes Claros - 2020.png"
+ },
+ {
+  "titulo": "Mapa Kernel COVID Montes Claros - 2021",
+  "arquivo": "data/img/mapas/04_mapa_kernel_covid_montes_claros_2021.jpg",
+  "original": "04. Mapa Kernel COVID Montes Claros - 2021.png"
+ },
+ {
+  "titulo": "Mapa Kernel COVID Masculino e Feminino - 2020",
+  "arquivo": "data/img/mapas/05_mapa_kernel_covid_masculino_e_feminino_2020.jpg",
+  "original": "05. Mapa Kernel COVID Masculino e Feminino - 2020.png"
+ },
+ {
+  "titulo": "Mapa Kernel COVID Masculino e Feminino - 2021",
+  "arquivo": "data/img/mapas/06_mapa_kernel_covid_masculino_e_feminino_2021.jpg",
+  "original": "06. Mapa Kernel COVID Masculino e Feminino - 2021.png"
+ },
+ {
+  "titulo": "Mapa Kernel COVID Obitos Masculino e Feminino - 2020",
+  "arquivo": "data/img/mapas/07_mapa_kernel_covid_obitos_masculino_e_feminino_2020.jpg",
+  "original": "07. Mapa Kernel COVID Obitos Masculino e Feminino - 2020.png"
+ },
+ {
+  "titulo": "Mapa Kernel COVID Obitos Masculino e Feminino - 2021",
+  "arquivo": "data/img/mapas/08_mapa_kernel_covid_obitos_masculino_e_feminino_2021.jpg",
+  "original": "08. Mapa Kernel COVID Obitos Masculino e Feminino - 2021.png"
+ },
+ {
+  "titulo": "Mapa Graduado Covid Faixa Etaria - 2020",
+  "arquivo": "data/img/mapas/09_mapa_graduado_covid_faixa_etaria_2020.jpg",
+  "original": "09. Mapa Graduado Covid Faixa Etaria - 2020.png"
+ },
+ {
+  "titulo": "Mapa Graduado Covid Faixa Etaria - 2021",
+  "arquivo": "data/img/mapas/10_mapa_graduado_covid_faixa_etaria_2021.jpg",
+  "original": "10. Mapa Graduado Covid Faixa Etaria - 2021.png"
+ }
+]

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geovisualização da COVID-19 em Montes Claros – MG (2020–2021)</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-titulos">
+    <h1 id="titulo">GEOVISUALIZAÇÃO DA COVID-19 EM MONTES CLAROS – MG</h1>
+    <p id="subtitulo">Análise espacial, epidemiológica e socioeconômica – 2020–2021</p>
+    <p class="autoria" id="autoria"></p>
+  </div>
+  <div class="topo-controles">
+    <label for="sel-regiao">Região de planejamento</label>
+    <select id="sel-regiao" aria-label="Selecionar região de planejamento"><option value="">Município (todas as 19 regiões)</option></select>
+  </div>
+</header>
+<div class="corpo">
+  <nav class="menu" aria-label="Módulos">
+    <button data-mod="m1"><span class="n">1</span>Visão geral epidemiológica</button>
+    <button data-mod="m2"><span class="n">2</span>Densidade de Kernel (KDE)</button>
+    <button data-mod="m3"><span class="n">3</span>Autocorrelação espacial bivariada</button>
+    <button data-mod="m4"><span class="n">4</span>Caracterização socioeconômica</button>
+    <button data-mod="m5"><span class="n">5</span>Integração e comparação</button>
+    <hr>
+    <button data-mod="metodologia"><span class="n">§</span>Metodologia e procedimentos</button>
+    <button data-mod="fichas"><span class="n">i</span>Fichas técnicas e fontes</button>
+    <button data-mod="validacao"><span class="n">✓</span>Validação dos dados</button>
+    <div class="menu-rodape" id="menu-rodape"></div>
+  </nav>
+  <main id="conteudo">
+    <div id="aviso-global" class="aviso-global" hidden></div>
+    <section id="m1" class="modulo"></section>
+    <section id="m2" class="modulo"></section>
+    <section id="m3" class="modulo"></section>
+    <section id="m4" class="modulo"></section>
+    <section id="m5" class="modulo"></section>
+    <section id="metodologia" class="modulo"></section>
+    <section id="fichas" class="modulo"></section>
+    <section id="validacao" class="modulo"></section>
+  </main>
+</div>
+<div id="lightbox" class="lightbox" hidden><div class="lb-inner"><button class="lb-fechar" aria-label="Fechar">×</button><div id="lb-conteudo"></div></div></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/chart.umd.js"></script>
+<script src="vendor/papaparse.min.js"></script>
+<script src="vendor/html2canvas.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/m1.js"></script>
+<script src="js/m2.js"></script>
+<script src="js/m3.js"></script>
+<script src="js/m4.js"></script>
+<script src="js/m5.js"></script>
+<script src="js/docs.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

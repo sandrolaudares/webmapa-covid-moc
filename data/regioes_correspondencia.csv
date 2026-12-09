@@ -1,0 +1,20 @@
+rp_id,area_km2,objectid_shp_covid,nome,nome_censo_original,iou_geom_censo_vs_covid
+1,4.501500485429576,22,Carmelo,Carmelo,1.0
+2,1.40391847200068,15,Centro,Centro,1.0
+3,4.719329424584518,13,Delfino,Delfino,1.0
+4,7.000361720978218,32,Distrito Industrial,Distrito Induatrial,1.0
+5,5.444768378675594,16,Ibituruna,Ibituruna,1.0
+6,14.263251277142693,26,Independência,Independência,1.0
+7,3.603956978643728,12,Major Prates,Major Prates,1.0
+8,9.878096409756516,10,Maracanã,Maracanã,1.0
+9,5.489497746049782,11,Morada do Parque,Morada do Parque,1.0
+10,8.04045720064867,27,Planalto,Planalto,1.0
+11,4.870826589851206,24,Renascença,Renascença,1.0
+12,6.039941096915778,20,Santa Rita,Santa Rita,1.0
+13,4.065925573772512,5,Santo Inácio,Santo Inacio,1.0
+14,3.976941507470946,25,Santos Reis,Santos Reis,1.0
+15,1.323088605905477,17,São José,São José,1.0
+16,2.808949159854617,21,Todos os Santos,Todos os Santos,1.0
+17,2.47454770293596,14,Vila Guilhermina,Vila Guilhermina,1.0
+18,2.313217204890119,23,Vila Oliveira,Vila Oliveira,1.0
+19,10.348000934119511,29,Vilage do Lago,Vilage do Lago,1.0
